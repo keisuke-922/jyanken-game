@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>マルチーズとじゃんけん！</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="janken.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>今日の運試し！</h1>
+            <p>1日1回、モルチーズとじゃんけんしよう🐾</p>
+        </header>
+
+        <main>
+            <div class="character-area">
+                <div class="speech-bubble" id="speech-bubble">
+                    <p>じゃんけん、しよっ🎵</p>
+                </div>
+                <!-- Generated maltese character image -->
+                <img src="maltese.png" alt="可愛い白のマルチーズ" class="character-img" id="character-img">
+            </div>
+
+            <div class="game-area" id="game-area">
+                <div class="opponent-hand" id="opponent-hand">
+                    <span class="hand-icon">❔</span>
+                </div>
+                <div class="result-text" id="result-text">最初はグー！じゃんけん...</div>
+                
+                <div class="buttons" id="action-buttons">
+                    <button class="janken-btn" data-hand="rock">✊ グー</button>
+                    <button class="janken-btn" data-hand="scissors">✌️ チョキ</button>
+                    <button class="janken-btn" data-hand="paper">✋ パー</button>
+                </div>
+            </div>
+
+            <div class="fortune-area hidden" id="fortune-area">
+                <h2>🌟 今日のあなたの運勢 🌟</h2>
+                <div class="fortune-result" id="fortune-result">
+                    <span class="fortune-rank" id="fortune-rank">大吉</span>
+                    <p class="fortune-message" id="fortune-message">今日は最高の一日になりそう！</p>
+                    <p class="lucky-color">ラッキーカラー: <span id="lucky-color-text">パステルピンク</span></p>
+                </div>
+                <p class="come-back-msg">また明日遊んでね！</p>
+            </div>
+        </main>
+    </div>
+    
+    <script src="janken.js"></script>
+</body>
+</html>
